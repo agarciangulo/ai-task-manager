@@ -1,0 +1,160 @@
+# Environment variables
+.env*
+!.env.example
+local_env.txt
+
+# Deployment environment files (contain sensitive data)
+deployment/env.yaml
+deployment/env-secure.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Separate projects (not part of this repo)
+cloud_security_ai_advisor/
+
+# IDE
+.idea/
+.vscode/
+.devcontainer/
+*.swp
+*.swo
+*~
+
+# Docker
+.docker/
+
+# Logs
+*.log
+logs/
+log/
+
+# Cache
+.cache/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Project specific
+*.db
+*.sqlite
+*.log
+chroma_db/
+embedding_cache.db
+email_storage/
+*.json.gz
+
+# Runtime files
+celerybeat-schedule
+celerybeat-schedule.db
+*.Rhistory
+
+# Result files (generated)
+hybrid_similarity_results_*.json
+
+# Security
+security_tokens.json
+*.pem
+*.key
+*.cert
+*.jwt
+pending_conversations*.json
+recurring_task.txt
+
+# Test results and reports
+test_*.json
+*_results_*.json
+e2e_test_results_*.json
+core_workflow_results_*.json
+task_similarity_results_*.json
+test_activity_recognition.py
+test_user_separation.py
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Documentation build
+docs/_build/
+docs/build/
+
+# Performance test results
+performance_results/
+benchmark_results/
+
+# Database dumps
+*.dump
+*.sql
+
+# Email storage (if not needed in repo)
+email_storage/emails/
+email_storage/archive/
+
+# Chroma database files
+chroma_db/
+*.chroma
+
+# Embedding cache
+embeddings_cache.db
+embedding_cache/
+
+# Plugin cache
+plugin_cache/
+plugins/__pycache__/
+
+# Development/Testing files
+src/api/app_auth_simple.py
+
+# API documentation
+api_docs/
+swagger/
+
+# Backup files
+*.backup
+*.old
+*.orig
+
+# Additional secret protection
+.env.backup
+.env.production
+.env.local
+.env.development
+deployment/env-gmail-processor.yaml
+deployment/env.yaml
+deployment/env-secure.yaml
+deployment/env-secure.yaml.backup 
